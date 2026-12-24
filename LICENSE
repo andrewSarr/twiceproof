@@ -1,0 +1,15 @@
+Twiceproof license
+
+Copyright (c) 2026 the Twiceproof author. All rights reserved.
+
+1. You may install Twiceproof and use its free features at no cost, for personal
+   and commercial work.
+2. The Pro features require a license key. One key covers one developer, on any
+   number of that developer's computers and continuous integration runs.
+3. You may not resell, rent or redistribute Twiceproof or its license keys, or
+   remove the license checks.
+4. Only test servers that you own or are allowed to test.
+5. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. Its analysis
+   can miss problems and can report problems that do not exist. A test that
+   passes does not prove that code is safe. The author is not liable for any
+   claim, damage or loss arising from its use.
