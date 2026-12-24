@@ -79,6 +79,8 @@ Each finding comes with:
 | Lock outside a transaction | `FOR UPDATE` that protects nothing |
 | Webhook applied on every delivery | the same event credited twice |
 
+Want the list without installing anything? [The double-action checklist](https://javacrafter06.gumroad.com/l/double-action-checklist) is a free 3-page PDF: 12 ways an API can do something twice, with the fix for each.
+
 ## Free and Pro
 
 | | Free | Pro |
